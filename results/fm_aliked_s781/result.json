@@ -1,0 +1,32 @@
+{
+  "model": "fm_aliked_s781",
+  "group": "FEAT",
+  "stage": "S-train",
+  "metric": "MMA_3px",
+  "value": 0.9276822209358215,
+  "baseline": 0.005718743894249201,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2057
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 21:07:25",
+  "extra": {
+    "params": 459658,
+    "data": "KITTI Object images, synthetic homographies",
+    "light_reimplementation": true,
+    "seed": 781,
+    "bs": 8,
+    "mutual_matches": 175.5166778564453,
+    "simple_reference": 0.005718743894249201,
+    "train_min": 8.5,
+    "peak_vram_gb": 0.9,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.9116554475824038,
+  "last10_loss": 0.5468593056499959,
+  "steps": 6000,
+  "gpu_h": 0.141,
+  "end": "2026-12-30 21:15:53"
+}
