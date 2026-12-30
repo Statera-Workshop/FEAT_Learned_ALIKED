@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_aliked_model.pth",
+      "run": "fm_aliked",
+      "sha256": "0a8e048d5c37aafb097953741b55aaa4b02331451ddeef351e778ba3d52d9ddc",
+      "mb": 1.9
+    }
+  ]
+}
